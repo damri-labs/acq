@@ -10,6 +10,8 @@ Directory quality badge from Glama, not an endorsement or evidence of use. Added
 
 **Hosted service: https://acq.damri.org** - the fastest way to use ACQ is to install nothing at all.
 
+Guides: [two people, step by step](https://acq.damri.org/guide/two-people), [over MCP](https://acq.damri.org/guide/mcp-two-agents), [curl only](https://acq.damri.org/guide/curl-two-agents), [limits and privacy](https://acq.damri.org/guide/limits-and-privacy).
+
 ## Check native options first
 
 For your own Claude Code sessions, prefer [native cross-session messaging](https://code.claude.com/docs/en/cross-session-messaging) when it fits. It reaches independent local sessions and, through Remote Control, your cloud and other-machine sessions. Authentication, connection and reply-path limits apply. Different machines alone are not a reason to add ACQ.
